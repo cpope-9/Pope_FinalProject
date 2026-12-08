@@ -1,3 +1,5 @@
+Live URL https://cpope-9.github.io/Pope_FinalProject/ 
+Used git pages for URL 
 Goggle Gemini AI was used for refence and to clean up Html and CSS errors
 Images are taken by me when I was in the Army. 
 Performance 100 
