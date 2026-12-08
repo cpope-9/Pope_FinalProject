@@ -1,0 +1,31 @@
+:root {
+--bg-primary: #faf9f6;       
+--bg-secondary: #f0eee9;     
+--bg-dark: #181816;          
+--text-primary: #181816;     
+--text-muted: #52514c;       
+--text-inverse: #faf9f6;
+--accent: #3f4f38;           
+--accent-hover: #2e3b29;     
+--border-subtle: #dcd9d0;
+
+--container-max: 1120px;
+--space-xs: 0.5rem;
+--space-sm: 1rem;
+--space-md: 2rem;
+--space-lg: 4rem;
+--space-xl: 6.5rem;
+--radius: 8px;
+
+--transition-fast: 180ms ease;
+--transition-smooth: 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after {
+box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* Offsets sticky header when clicking anchor links */
+}
